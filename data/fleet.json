@@ -1,0 +1,472 @@
+{
+  "transcoder": [
+    {
+      "path": "basis-r180/basis_transcoder.js",
+      "size": 57529,
+      "sha": "8478b5b6d6b74e7d3082b89f6417321d8d1dc0307f2b30d4484bb11b441696a1"
+    },
+    {
+      "path": "basis-r180/basis_transcoder.wasm",
+      "size": 527333,
+      "sha": "6cf17dc889352c42e9acf8897107978d127005fe3386c36a0e3845e27967630a"
+    }
+  ],
+  "cab": [
+    {
+      "id": "car27",
+      "lod": 0,
+      "path": "cab-c1b898f4170d/car27.glb",
+      "size": 29546472,
+      "sha": "c34a10b98be32779b2ea73e13dc1a5fb048349b47a266135c612bab74bc99abf"
+    },
+    {
+      "id": "car27",
+      "lod": 1,
+      "path": "cab-c1b898f4170d/car27_lod1.glb",
+      "size": 6375668,
+      "sha": "7487317fb472c01636d1e4211c8f4243a66648957348242276054e857fbc077e"
+    }
+  ],
+  "people": [
+    {
+      "id": "caleb",
+      "lod": 0,
+      "path": "people-4dc00a65468c/people/caleb.glb",
+      "size": 3654288,
+      "sha": "ae2b09dff6a064590bfddf4d9e2b8ab571df992a7629129a98a8ed79d23ae33a"
+    },
+    {
+      "id": "darius",
+      "lod": 0,
+      "path": "people-4dc00a65468c/people/darius.glb",
+      "size": 3851316,
+      "sha": "f40dfdd1c6f5ce6afa746bc0c462f9fecf16404e621c95393bbefa19656b4112"
+    },
+    {
+      "id": "emi",
+      "lod": 0,
+      "path": "people-4dc00a65468c/people/emi.glb",
+      "size": 3510432,
+      "sha": "73cbef5ed3a8d8286d2419a34d22262cfb03b15d9a692ae3e9c835749ad98f1a"
+    },
+    {
+      "id": "felix",
+      "lod": 0,
+      "path": "people-4dc00a65468c/people/felix.glb",
+      "size": 3467628,
+      "sha": "8e1d988b791bd7ca54174ce6d0dc39a20eb20b3b41c3af164295dd1f7fc45192"
+    },
+    {
+      "id": "inez",
+      "lod": 0,
+      "path": "people-4dc00a65468c/people/inez.glb",
+      "size": 3901900,
+      "sha": "4fe5e7605865f2e47ecd64eba664fd40b37b909f4f6a6e2346ab6f56b567bf18"
+    },
+    {
+      "id": "jean",
+      "lod": 0,
+      "path": "people-4dc00a65468c/people/jean.glb",
+      "size": 3686356,
+      "sha": "13a4ff5e3059dfa21f23bf26669321054ed216bdc247c40107b839bcae810633"
+    },
+    {
+      "id": "lou",
+      "lod": 0,
+      "path": "people-4dc00a65468c/people/lou.glb",
+      "size": 5284600,
+      "sha": "fe8ff307daaaab2bb922c7a5f3a0eb06628c9f6a6628dd57452bce913eafdef5"
+    },
+    {
+      "id": "maya",
+      "lod": 0,
+      "path": "people-4dc00a65468c/people/maya.glb",
+      "size": 3832968,
+      "sha": "c7fc63cc4d7c93385cf48ccd445b93be6db652de1096d1cd4805ba83b014d6e0"
+    },
+    {
+      "id": "priya",
+      "lod": 0,
+      "path": "people-4dc00a65468c/people/priya.glb",
+      "size": 3531576,
+      "sha": "5cb52f044acef2b86c68e5649028eb4e6285a44cb8690054b0130c1af17fb921"
+    },
+    {
+      "id": "rosa",
+      "lod": 0,
+      "path": "people-4dc00a65468c/people/rosa.glb",
+      "size": 3567948,
+      "sha": "ffb9c2f0c470799795d1b9b0817c1a6e8f5612560cd23bc185e7d433df2de1d3"
+    },
+    {
+      "id": "walt",
+      "lod": 0,
+      "path": "people-4dc00a65468c/people/walt.glb",
+      "size": 3605108,
+      "sha": "012b744511aef984ac542536d5712a14d98c439310702747a5457d6a9a0261c4"
+    },
+    {
+      "id": "caleb",
+      "lod": 1,
+      "path": "people-4dc00a65468c/people/lod1/caleb.glb",
+      "size": 997172,
+      "sha": "4b7f72e27ef6a1d8b4597c841ad464f04a8087a1311b17aa8960de5816b5bca2"
+    },
+    {
+      "id": "darius",
+      "lod": 1,
+      "path": "people-4dc00a65468c/people/lod1/darius.glb",
+      "size": 973732,
+      "sha": "be4333e5dce83cb83296f31b4fa4569a562ef1d71259053317793c47cbfee5cd"
+    },
+    {
+      "id": "emi",
+      "lod": 1,
+      "path": "people-4dc00a65468c/people/lod1/emi.glb",
+      "size": 981028,
+      "sha": "a009447abeb3f0e4a9f24aa536342e097ee5034b1b9a8f0bcd968eae8127ebe0"
+    },
+    {
+      "id": "felix",
+      "lod": 1,
+      "path": "people-4dc00a65468c/people/lod1/felix.glb",
+      "size": 971708,
+      "sha": "017c9a854e9f83d25e47fb185b95829a5bc6c11aa539cfb0611ccb3d61d53ad7"
+    },
+    {
+      "id": "inez",
+      "lod": 1,
+      "path": "people-4dc00a65468c/people/lod1/inez.glb",
+      "size": 973572,
+      "sha": "bcf47bccd78bc4b130ed0db60b19c3c9130b75535971ab5ea372a36d0bcbd160"
+    },
+    {
+      "id": "jean",
+      "lod": 1,
+      "path": "people-4dc00a65468c/people/lod1/jean.glb",
+      "size": 1048860,
+      "sha": "c014412efc4376e6423301e6b4fe494886d5e54dde976a14bb37805c4fe8efc0"
+    },
+    {
+      "id": "lou",
+      "lod": 1,
+      "path": "people-4dc00a65468c/people/lod1/lou.glb",
+      "size": 898616,
+      "sha": "d1a14ce9327f8edeacd56409c62ccfa1c7ce011fcfa1b8e9cc7245a45b89f6c1"
+    },
+    {
+      "id": "maya",
+      "lod": 1,
+      "path": "people-4dc00a65468c/people/lod1/maya.glb",
+      "size": 1161604,
+      "sha": "f58b88bb13f0b84d30869e9012c0f22b2ec0458114eb10c50aa1db94c5e15cf2"
+    },
+    {
+      "id": "priya",
+      "lod": 1,
+      "path": "people-4dc00a65468c/people/lod1/priya.glb",
+      "size": 995188,
+      "sha": "933934a8edd3951e202b28b538116244a69d7a2425fc621e98c107f672b828ea"
+    },
+    {
+      "id": "rosa",
+      "lod": 1,
+      "path": "people-4dc00a65468c/people/lod1/rosa.glb",
+      "size": 1004212,
+      "sha": "a9abc04d3e9e17ca1bd529f09882a3be429f675c36b93c8a1312ea5f419caf15"
+    },
+    {
+      "id": "walt",
+      "lod": 1,
+      "path": "people-4dc00a65468c/people/lod1/walt.glb",
+      "size": 1006016,
+      "sha": "b6c74539d04de6a76e291fe9cc0e33cf202a7cd463313ef4e539743cc625c18d"
+    },
+    {
+      "id": "caleb",
+      "lod": 2,
+      "path": "people-4dc00a65468c/people/lod2/caleb.glb",
+      "size": 332100,
+      "sha": "afdcf2552cd31796248e6a4a10e141261899ae58ee98c211c541aa28ca5647aa"
+    },
+    {
+      "id": "darius",
+      "lod": 2,
+      "path": "people-4dc00a65468c/people/lod2/darius.glb",
+      "size": 336332,
+      "sha": "908f3064aead0a8c3137f75268144d4cff701c35e0313dfcc5b57f7833cf1a32"
+    },
+    {
+      "id": "emi",
+      "lod": 2,
+      "path": "people-4dc00a65468c/people/lod2/emi.glb",
+      "size": 339544,
+      "sha": "6b4d188b5a9fd981bdb04eee7182caa39a4e14ac5b54b161cfeccf5a356a5ea2"
+    },
+    {
+      "id": "felix",
+      "lod": 2,
+      "path": "people-4dc00a65468c/people/lod2/felix.glb",
+      "size": 343044,
+      "sha": "ca89c033b6e9d7c35eedfb490f8c85055550722d60898ed98106ddee16d8dedd"
+    },
+    {
+      "id": "inez",
+      "lod": 2,
+      "path": "people-4dc00a65468c/people/lod2/inez.glb",
+      "size": 332188,
+      "sha": "fa03f843ca7624a39915673f4eeb756e538ec0402cce3bb391f11797442a40c2"
+    },
+    {
+      "id": "jean",
+      "lod": 2,
+      "path": "people-4dc00a65468c/people/lod2/jean.glb",
+      "size": 334448,
+      "sha": "9e114b781e297df53809025955954632582b735ab3442bd7e5532d9ec29bf21d"
+    },
+    {
+      "id": "lou",
+      "lod": 2,
+      "path": "people-4dc00a65468c/people/lod2/lou.glb",
+      "size": 243268,
+      "sha": "d581891bfec325589b20839d377ca500b3f8e01f75d4a92f64e5f5cb8acd2505"
+    },
+    {
+      "id": "maya",
+      "lod": 2,
+      "path": "people-4dc00a65468c/people/lod2/maya.glb",
+      "size": 371184,
+      "sha": "f683110cf238dc6fc94ca41c4786fb3b01e0add82bc9b25202ec016383bb0e90"
+    },
+    {
+      "id": "priya",
+      "lod": 2,
+      "path": "people-4dc00a65468c/people/lod2/priya.glb",
+      "size": 328028,
+      "sha": "be16d2abcaa2348abc0c1bc431ec311d9287b244d1db4e2b5c739551773cf8dc"
+    },
+    {
+      "id": "rosa",
+      "lod": 2,
+      "path": "people-4dc00a65468c/people/lod2/rosa.glb",
+      "size": 331400,
+      "sha": "69afc16ea526690da63a33cf1d492037e18251425e152bc6469d85fa5846eba6"
+    },
+    {
+      "id": "walt",
+      "lod": 2,
+      "path": "people-4dc00a65468c/people/lod2/walt.glb",
+      "size": 339604,
+      "sha": "4b2f5264598aa5a200999904b7c3fcb44c76f58ca0a9106b84d41d02bf66e92b"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "asphalt",
+      "kind": "texels",
+      "width": 1920,
+      "height": 1920,
+      "size": 11013522,
+      "path": "paint-7805feff2898/asphalt.bin",
+      "sha": "7805feff28984dc9a4887ea407a425e7841db98aaa1a307379490c20bedd4638"
+    },
+    {
+      "id": "bark",
+      "kind": "texels",
+      "width": 768,
+      "height": 1536,
+      "size": 2994214,
+      "path": "paint-9aea7d87a95c/bark.bin",
+      "sha": "9aea7d87a95c3da8694878c408ccfafd1fac21c2236fab27d4d8382a1963a35a"
+    },
+    {
+      "id": "timber",
+      "kind": "texels",
+      "width": 1344,
+      "height": 1728,
+      "size": 6746987,
+      "path": "paint-a6cc9bcef771/timber.bin",
+      "sha": "a6cc9bcef771b00e198b0b318a1c50c9e940c163f4a620b94882156ece7cdf8a"
+    },
+    {
+      "id": "redbrick",
+      "kind": "texels",
+      "width": 1024,
+      "height": 1024,
+      "size": 3236100,
+      "path": "paint-88c867754fe4/redbrick.bin",
+      "sha": "88c867754fe45a28576797cd17b8c008f2dbb47f527a0a7a2d13085c53547811"
+    },
+    {
+      "id": "ashlar",
+      "kind": "texels",
+      "width": 1024,
+      "height": 1024,
+      "size": 2866453,
+      "path": "paint-b8d55b899a18/ashlar.bin",
+      "sha": "b8d55b899a18cb6cf3e37f133a03844f9ca0598d8f028fae7155bd252919e7dc"
+    },
+    {
+      "id": "plaster",
+      "kind": "texels",
+      "width": 1024,
+      "height": 1024,
+      "size": 3163508,
+      "path": "paint-86404c605b9a/plaster.bin",
+      "sha": "86404c605b9a8e3acdebaeec09d14edfa0a5a7ef5dbcf0d7ec2bfc5ef60ede6b"
+    },
+    {
+      "id": "siding",
+      "kind": "texels",
+      "width": 1024,
+      "height": 1024,
+      "size": 2549701,
+      "path": "paint-1089ae7ae664/siding.bin",
+      "sha": "1089ae7ae664e6e10c1e68a3197618e91b0736a3ec197ee9c76d47dec9fef095"
+    },
+    {
+      "id": "concrete",
+      "kind": "texels",
+      "width": 1024,
+      "height": 1024,
+      "size": 2895385,
+      "path": "paint-25485ab46890/concrete.bin",
+      "sha": "25485ab4689076af60037727c9fd6e8c93d7e56144eb6e703369ce880bf58305"
+    },
+    {
+      "id": "island",
+      "kind": "texels",
+      "width": 1152,
+      "height": 1024,
+      "size": 752484,
+      "path": "paint-06b118be8457/island.bin",
+      "sha": "06b118be8457203bac1ac196cd1c73a917114a619e00db9d78a4eb6ddf35f30a"
+    },
+    {
+      "id": "marin",
+      "kind": "texels",
+      "width": 2304,
+      "height": 1536,
+      "size": 1885645,
+      "path": "paint-0924cc2431b9/marin.bin",
+      "sha": "0924cc2431b9db0c3efb353e6d852e12b15c09e13567ed488b87d2a2f5405f8e"
+    },
+    {
+      "id": "basin",
+      "kind": "texels",
+      "width": 1728,
+      "height": 896,
+      "size": 386373,
+      "path": "paint-4ae28d94ddef/basin.bin",
+      "sha": "4ae28d94ddef7c4fbdd917254c9c38ff996f026b2c4e7ced96f6442d3ae3bd05"
+    },
+    {
+      "id": "west",
+      "kind": "texels",
+      "width": 1728,
+      "height": 480,
+      "size": 611062,
+      "path": "paint-d9493e9d7fd7/west.bin",
+      "sha": "d9493e9d7fd718dae1435c3f16910839b9399cd217aecb279fc11218a1332fb2"
+    },
+    {
+      "id": "cove",
+      "kind": "texels",
+      "width": 768,
+      "height": 768,
+      "size": 434414,
+      "path": "paint-40c7fde9c23f/cove.bin",
+      "sha": "40c7fde9c23fca28b43501e2c57c665d673a6459a3b914e5ecf3a0a2e6d2a2e1"
+    },
+    {
+      "id": "salt",
+      "kind": "texels",
+      "width": 1024,
+      "height": 1024,
+      "size": 1054258,
+      "path": "paint-0c3d15166f12/salt.bin",
+      "sha": "0c3d15166f127685bebac717673e8f560056cf213a72a2c44afa449f7beef9f2"
+    },
+    {
+      "id": "docklight",
+      "kind": "texels",
+      "width": 256,
+      "height": 242,
+      "size": 211390,
+      "path": "paint-ae315aec4de4/docklight.bin",
+      "sha": "ae315aec4de4d9b724ac4765064118fa67f4b5199c0ba812d3c1e08aef83a158"
+    },
+    {
+      "id": "pioneer",
+      "kind": "texels",
+      "width": 576,
+      "height": 576,
+      "size": 564811,
+      "path": "paint-e300ca256d49/pioneer.bin",
+      "sha": "e300ca256d49779cb1ecf97bdb2a4e3ea8ede4a7ae35ffcb79b3e371a7ff6c27"
+    },
+    {
+      "id": "town",
+      "kind": "texels",
+      "width": 1664,
+      "height": 1696,
+      "size": 1827494,
+      "path": "paint-28667b506425/town.bin",
+      "sha": "28667b506425bf520b433def8692e7d72ca15632b8f9eb4d41961a12478325bb"
+    },
+    {
+      "id": "curtain",
+      "kind": "texels",
+      "width": 1024,
+      "height": 1024,
+      "size": 264844,
+      "path": "paint-4d75a815a511/curtain.bin",
+      "sha": "4d75a815a51127c13577882d843d0e3d3194c7deb072f5db8a21b8b053493111"
+    },
+    {
+      "id": "estuary",
+      "kind": "texels",
+      "width": 992,
+      "height": 1664,
+      "size": 997870,
+      "path": "paint-d89a67f466aa/estuary.bin",
+      "sha": "d89a67f466aaf5fb2919385c51c675cfef309039b9adfd9b0f2dc6e2979e29a3"
+    },
+    {
+      "id": "oakland",
+      "kind": "texels",
+      "width": 576,
+      "height": 1024,
+      "size": 487519,
+      "path": "paint-f53e85180e43/oakland.bin",
+      "sha": "f53e85180e439bdc02b6131b55283de8035e5c6279009bf1ebbacd339e8cc3a1"
+    },
+    {
+      "id": "sunmap",
+      "kind": "texels",
+      "width": 3584,
+      "height": 1792,
+      "size": 2015391,
+      "path": "paint-1996aa36c6ed/sunmap.bin",
+      "sha": "1996aa36c6ed265ddbc28ada25696f97175743c3d3b2c7efb0fa99f911505d3c"
+    },
+    {
+      "id": "repairs",
+      "kind": "texels",
+      "width": 640,
+      "height": 4096,
+      "size": 1391631,
+      "path": "paint-cf9274ecb2b8/repairs.bin",
+      "sha": "cf9274ecb2b80824a73858e871d7fca6699bd18757e51a8c041b52a0b033b80d"
+    },
+    {
+      "id": "pacific",
+      "kind": "texels",
+      "width": 1152,
+      "height": 704,
+      "size": 793974,
+      "path": "paint-62406db18115/pacific.bin",
+      "sha": "62406db18115407da8fd0ef846f96dd19aacc23266bd545e1ab0216f1575795b"
+    }
+  ]
+}

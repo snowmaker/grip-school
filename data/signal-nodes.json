@@ -1,0 +1,58 @@
+[
+  {
+    "street": "Powell",
+    "cross": "Geary",
+    "highway": "traffic_signals",
+    "node": 552853360,
+    "lat": 37.7873704,
+    "lon": -122.4082462,
+    "ways": {
+      "Powell Street": 406581247,
+      "Geary Street": 968937446
+    },
+    "source": "powell.osm",
+    "flow": "west"
+  },
+  {
+    "street": "Powell",
+    "cross": "Post",
+    "highway": "traffic_signals",
+    "node": 6988532585,
+    "lat": 37.7882931,
+    "lon": -122.4084335,
+    "ways": {
+      "Powell Street": 746808402,
+      "Post Street": 667569398
+    },
+    "source": "powell.osm",
+    "flow": "east"
+  },
+  {
+    "street": "Powell",
+    "cross": "Sutter",
+    "highway": "traffic_signals",
+    "node": 65303544,
+    "lat": 37.7892289,
+    "lon": -122.4086156,
+    "ways": {
+      "Powell Street": 674757887,
+      "Sutter Street": 415726782
+    },
+    "source": "powell.osm",
+    "flow": "west"
+  },
+  {
+    "street": "Hyde",
+    "cross": "Vallejo",
+    "highway": "traffic_signals",
+    "node": 65299391,
+    "lat": 37.7973433,
+    "lon": -122.4186878,
+    "ways": {
+      "Hyde Street": 1111695244,
+      "Vallejo Street": 35977367
+    },
+    "source": "russian.osm",
+    "flow": "both"
+  }
+]

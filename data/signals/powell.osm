@@ -1,0 +1,213 @@
+<?xml version='1.0' encoding='utf-8'?>
+<osm version="0.6" generator="Grip School signal survey" copyright="OpenStreetMap contributors" attribution="https://www.openstreetmap.org/copyright" license="https://opendatacommons.org/licenses/odbl/1-0/">
+  <node id="65303541" lat="37.7894357" lon="-122.4069817">
+    <tag k="highway" v="traffic_signals" />
+  </node>
+  <node id="65303544" lat="37.7892289" lon="-122.4086156">
+    <tag k="highway" v="traffic_signals" />
+  </node>
+  <node id="65326740" lat="37.7871562" lon="-122.4098893">
+    <tag k="highway" v="traffic_signals" />
+  </node>
+  <node id="381949414" lat="37.7883476" lon="-122.4080070" />
+  <node id="386885670" lat="37.7883768" lon="-122.4077722" />
+  <node id="552853360" lat="37.7873704" lon="-122.4082462">
+    <tag k="highway" v="traffic_signals" />
+  </node>
+  <node id="552853367" lat="37.7882806" lon="-122.4085313" />
+  <node id="1308305528" lat="37.7878249" lon="-122.4083373" />
+  <node id="1578907668" lat="37.7864339" lon="-122.4080561">
+    <tag k="highway" v="traffic_signals" />
+  </node>
+  <node id="1578907675" lat="37.7873737" lon="-122.4082287" />
+  <node id="1578907676" lat="37.7873672" lon="-122.4082629" />
+  <node id="1578907708" lat="37.7882181" lon="-122.4084181" />
+  <node id="1578907722" lat="37.7883064" lon="-122.4083241" />
+  <node id="1578907724" lat="37.7882953" lon="-122.4084163" />
+  <node id="1578907730" lat="37.7892310" lon="-122.4085992" />
+  <node id="1578907732" lat="37.7892266" lon="-122.4086335" />
+  <node id="4177158847" lat="37.7890824" lon="-122.4097754" />
+  <node id="4177227589" lat="37.7882573" lon="-122.4087139" />
+  <node id="5828476940" lat="37.7883767" lon="-122.4084505" />
+  <node id="6250502484" lat="37.7882928" lon="-122.4079500" />
+  <node id="6250503085" lat="37.7882642" lon="-122.4083070" />
+  <node id="6250503107" lat="37.7865100" lon="-122.4080704" />
+  <node id="6250503111" lat="37.7872940" lon="-122.4082309" />
+  <node id="6250503116" lat="37.7873549" lon="-122.4083270" />
+  <node id="6250503119" lat="37.7874558" lon="-122.4082632" />
+  <node id="6250503123" lat="37.7873914" lon="-122.4081364" />
+  <node id="6319217953" lat="37.7892619" lon="-122.4086056" />
+  <node id="6319217954" lat="37.7892579" lon="-122.4086397" />
+  <node id="6319217960" lat="37.7901561" lon="-122.4088536">
+    <tag k="highway" v="traffic_signals" />
+  </node>
+  <node id="6319217967" lat="37.7898622" lon="-122.4086996" />
+  <node id="6319217971" lat="37.7901678" lon="-122.4087612">
+    <tag k="highway" v="traffic_signals" />
+  </node>
+  <node id="6378899323" lat="37.7894210" lon="-122.4070977" />
+  <node id="6904057653" lat="37.7873236" lon="-122.4085733" />
+  <node id="6907017572" lat="37.7891758" lon="-122.4090361" />
+  <node id="6907017573" lat="37.7893908" lon="-122.4073349" />
+  <node id="6988532585" lat="37.7882931" lon="-122.4084335">
+    <tag k="highway" v="traffic_signals" />
+  </node>
+  <node id="6988532588" lat="37.7882911" lon="-122.4084492" />
+  <node id="6988532591" lat="37.7882159" lon="-122.4083553" />
+  <node id="6988532592" lat="37.7879686" lon="-122.4082922" />
+  <node id="7231068055" lat="37.7891441" lon="-122.4085992" />
+  <node id="7231068057" lat="37.7892148" lon="-122.4087270" />
+  <node id="7231068058" lat="37.7892393" lon="-122.4085333" />
+  <node id="7231068059" lat="37.7893270" lon="-122.4085901" />
+  <node id="7231068063" lat="37.7893156" lon="-122.4086825" />
+  <node id="7231068071" lat="37.7900806" lon="-122.4088382" />
+  <node id="7231068072" lat="37.7900922" lon="-122.4087460" />
+  <node id="9444088964" lat="37.7874509" lon="-122.4076539" />
+  <node id="9604862791" lat="37.7891107" lon="-122.4095512" />
+  <node id="9737535370" lat="37.7882680" lon="-122.4086293" />
+  <node id="10000754016" lat="37.7872433" lon="-122.4092041" />
+  <node id="10281649552" lat="37.7871681" lon="-122.4097955" />
+  <node id="11481847196" lat="37.7876050" lon="-122.4082932" />
+  <node id="11481847199" lat="37.7882888" lon="-122.4084149" />
+  <node id="11481847200" lat="37.7881979" lon="-122.4083371" />
+  <node id="11481847201" lat="37.7882553" lon="-122.4082643" />
+  <node id="12408470464" lat="37.7878601" lon="-122.4083263" />
+  <node id="12408470465" lat="37.7882712" lon="-122.4084113" />
+  <way id="28841121">
+    <nd ref="65303541" />
+    <nd ref="6378899323" />
+    <nd ref="6907017573" />
+    <nd ref="7231068058" />
+    <nd ref="1578907730" />
+    <nd ref="65303544" />
+    <tag k="highway" v="tertiary" />
+    <tag k="name" v="Sutter Street" />
+    <tag k="oneway" v="yes" />
+  </way>
+  <way id="84654238">
+    <nd ref="1308305528" />
+    <nd ref="1578907708" />
+    <nd ref="6988532585" />
+    <tag k="highway" v="tertiary" />
+    <tag k="name" v="Powell Street" />
+  </way>
+  <way id="290052331">
+    <nd ref="1578907668" />
+    <nd ref="6250503107" />
+    <nd ref="6250503111" />
+    <nd ref="552853360" />
+    <tag k="highway" v="tertiary" />
+    <tag k="name" v="Powell Street" />
+  </way>
+  <way id="406581247">
+    <nd ref="552853360" />
+    <nd ref="6250503119" />
+    <nd ref="11481847196" />
+    <tag k="highway" v="tertiary" />
+    <tag k="name" v="Powell Street" />
+  </way>
+  <way id="415726782">
+    <nd ref="65303544" />
+    <nd ref="1578907732" />
+    <nd ref="7231068057" />
+    <nd ref="6907017572" />
+    <nd ref="9604862791" />
+    <nd ref="4177158847" />
+    <tag k="highway" v="tertiary" />
+    <tag k="name" v="Sutter Street" />
+    <tag k="oneway" v="yes" />
+  </way>
+  <way id="417101714">
+    <nd ref="6988532585" />
+    <nd ref="1578907724" />
+    <nd ref="1578907722" />
+    <nd ref="381949414" />
+    <nd ref="386885670" />
+    <tag k="highway" v="tertiary" />
+    <tag k="name" v="Post Street" />
+    <tag k="oneway" v="yes" />
+  </way>
+  <way id="417101716">
+    <nd ref="4177227589" />
+    <nd ref="9737535370" />
+    <nd ref="552853367" />
+    <nd ref="6988532588" />
+    <nd ref="6988532585" />
+    <tag k="highway" v="tertiary" />
+    <tag k="name" v="Post Street" />
+    <tag k="oneway" v="yes" />
+  </way>
+  <way id="512523366">
+    <nd ref="6988532585" />
+    <nd ref="5828476940" />
+    <nd ref="7231068055" />
+    <nd ref="65303544" />
+    <tag k="highway" v="tertiary" />
+    <tag k="name" v="Powell Street" />
+  </way>
+  <way id="589368075">
+    <nd ref="9444088964" />
+    <nd ref="6250503123" />
+    <nd ref="1578907675" />
+    <nd ref="552853360" />
+    <tag k="highway" v="secondary" />
+    <tag k="name" v="Geary Street" />
+    <tag k="oneway" v="yes" />
+  </way>
+  <way id="667569398">
+    <nd ref="6988532585" />
+    <nd ref="11481847199" />
+    <nd ref="6250503085" />
+    <nd ref="11481847201" />
+    <nd ref="6250502484" />
+    <nd ref="386885670" />
+    <tag k="highway" v="tertiary_link" />
+    <tag k="name" v="Post Street" />
+    <tag k="oneway" v="yes" />
+  </way>
+  <way id="674757879">
+    <nd ref="6319217960" />
+    <nd ref="7231068071" />
+    <nd ref="7231068063" />
+    <nd ref="6319217954" />
+    <nd ref="65303544" />
+    <tag k="highway" v="tertiary" />
+    <tag k="name" v="Powell Street" />
+    <tag k="oneway" v="yes" />
+  </way>
+  <way id="674757887">
+    <nd ref="65303544" />
+    <nd ref="6319217953" />
+    <nd ref="7231068059" />
+    <nd ref="6319217967" />
+    <nd ref="7231068072" />
+    <nd ref="6319217971" />
+    <tag k="highway" v="tertiary" />
+    <tag k="name" v="Powell Street" />
+    <tag k="oneway" v="yes" />
+  </way>
+  <way id="746808402">
+    <nd ref="1308305528" />
+    <nd ref="12408470464" />
+    <nd ref="6988532592" />
+    <nd ref="11481847200" />
+    <nd ref="6988532591" />
+    <nd ref="12408470465" />
+    <nd ref="6988532585" />
+    <tag k="highway" v="tertiary_link" />
+    <tag k="name" v="Powell Street" />
+    <tag k="oneway" v="yes" />
+  </way>
+  <way id="968937446">
+    <nd ref="552853360" />
+    <nd ref="1578907676" />
+    <nd ref="6250503116" />
+    <nd ref="6904057653" />
+    <nd ref="10000754016" />
+    <nd ref="10281649552" />
+    <nd ref="65326740" />
+    <tag k="highway" v="secondary" />
+    <tag k="name" v="Geary Street" />
+    <tag k="oneway" v="yes" />
+  </way>
+</osm>

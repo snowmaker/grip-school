@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Grip School · Powell–Hyde</title>
+<style>
+:root{--bg:#102625;--ink:#fff1d0;--gold:#efbd72;color-scheme:dark}
+*{box-sizing:border-box}html,body{margin:0;overflow:hidden;background:var(--bg);color:var(--ink);font:15px/1.44 system-ui,-apple-system,Arial,sans-serif}
+h1,h2,h3,p{padding:0;margin:0}
+a{color:var(--gold)}
+/* ---------- game ---------- */
+#game{position:relative;height:100vh;height:100dvh;background:#000;overflow:hidden;user-select:none}
+#view{position:absolute;inset:0;cursor:grab}#view canvas{width:100%;height:100%;display:block}
+.panel{background:#102322f3;border:1px solid #84633e;border-radius:10px}
+.flash{position:absolute;inset:0;pointer-events:none;opacity:0}.flash.bad.go{animation:fl .5s}@keyframes fl{0%{opacity:.35;background:radial-gradient(ellipse at center,transparent 40%,#c0201066)}100%{opacity:0}}
+.overlay{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(8,7,6,.55);z-index:5;padding:20px;overflow:auto}
+.overlay.hide,.hide{display:none!important}
+#view{touch-action:none}
+#game.clean>:not(#view){display:none!important}
+#instruments{position:absolute;pointer-events:none;inset:0;width:100%;height:100%}
+.sr{position:absolute;left:-10000px;top:auto;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+#break{position:absolute;top:15px;right:15px;background:#142c2c;color:#fff1c9;border:1px solid #d5a961;border-radius:7px;width:45px;height:45px;box-shadow:0 2px 2px #190f0c77;cursor:pointer}
+#break:before{content:'';display:block;border-inline:5px solid #f8dfac;width:5px;height:17px;margin:auto}
+#break:hover{background:#81322a}
+@media(min-width:2100px) and (min-height:1100px){#break{width:60px;height:60px;border-radius:9px}#break:before{width:7px;height:23px;border-inline-width:7px}}
+#game:has(:is(#intro,#pause,#result):not(.hide)) :is(#break,#instruments){display:none}
+@media(max-height:505px),(max-width:800px){#break{width:37px;height:37px;top:8px;right:8px}}
+</style></head>
+<body>
+<section id="station" role="status" aria-live="polite">
+  <div>
+    <div class="departure-seal" aria-hidden="true"><span>27</span></div>
+    <strong>Grip School</strong>
+    <div class="line-name">Powell &amp; Hyde Sts.</div>
+    <p id="loading">Preparing Car 27 for service…</p>
+    <div class="depart-track" aria-hidden="true"><span id="load-fill"></span></div>
+    <div id="load-percent" aria-hidden="true">0%</div>
+    <noscript>Turn on JavaScript to run Grip School.</noscript>
+  </div>
+</section>
+<div id="game">
+  <div id="view"></div>
+  <canvas id="instruments" aria-hidden="true"></canvas>
+  <button id="break" title="Pause (Esc)" aria-label="Pause"></button>
+  <div class="sr" aria-live="polite" id="coach"></div>
+  <div class="sr" aria-live="polite" id="route-tip"></div>
+  <div class="sr" aria-live="polite" id="voiceText"></div>
+  <div class="sr" id="toast"></div>
+  <div class="sr" role="status" id="notes"></div>
+  <div id="flash" class="flash"></div>
+  <div id="turn" class="hide">
+    <div class="enamel turn-banner"><div class="eyebrow" id="turn-name"></div><strong id="place"></strong></div>
+    <button id="skip" class="tag-btn">Skip · Esc / Enter</button>
+    <button id="leave-turn" class="tag-btn">Back · Esc</button>
+    <div class="turn-bottom">
+      <div id="turn-caption" aria-live="polite"></div>
+      <div class="enamel turn-row">
+        <div class="turn-readings">
+          <strong id="turn-action" role="status"></strong><b id="turn-angle"></b>
+          <div class="turn-line" id="turn-meter" role="progressbar" aria-label="Track alignment in degrees" aria-valuemin="0" aria-valuemax="180">
+            <span id="rotation"></span><span id="turn-zone"></span>
+          </div>
+        </div>
+        <button id="push" class="tag-btn"><span id="push-label">Hold Space to push</span>
+          <span class="effort-line"><span id="push-force"></span></span>
+        </button>
+      </div>
+    </div>
+  </div>
+  <div id="studio" class="hide" aria-label="Trip camera"></div>
+  <div id="pause" class="overlay hide" role="dialog" aria-label="Paused"></div>
+  <div id="intro" class="overlay" aria-label="Grip School">
+    <div id="dispatch"></div>
+    <div id="access-note" role="status"></div>
+    <div class="photo-caption"><span>Hyde at Lombard</span>San Francisco · California</div>
+    <button class="credit" data-screen="credits">© OpenStreetMap contributors · ODbL 1.0</button>
+  </div>
+  <div class="overlay hide" id="result" aria-label="Instructor's notes">
+    <canvas id="worksheet" role="img"></canvas>
+    <div id="choices"></div>
+    <div class="overlay hide" id="ledger"><div id="log-body"></div></div>
+  </div>
+</div>
+<!--game-->
+</body></html>

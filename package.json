@@ -1,0 +1,25 @@
+{
+  "name": "grip-school",
+  "version": "2.3.0",
+  "description": "A cable car driver's school for the Powell–Hyde line",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "start": "bash scripts/serve.sh",
+    "test:phone": "bash scripts/verify-phones.sh local",
+    "check:phone": "bash scripts/verify-phones.sh",
+    "test": "bash scripts/one-browser.sh node tests/autopilot.mjs"
+  },
+  "devDependencies": {
+    "@napi-rs/canvas": "0.1.97",
+    "esbuild": "0.28.2",
+    "koffi": "2.15.6",
+    "linkedom": "0.18.12",
+    "playwright": "1.60.0",
+    "webgpu": "0.6.2"
+  },
+  "dependencies": {
+    "three": "0.180.0"
+  }
+}
